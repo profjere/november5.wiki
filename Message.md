@@ -1,0 +1,1 @@
+Someone needs to add images to page2.html
